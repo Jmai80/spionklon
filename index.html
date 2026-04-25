@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spionklon</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <h1>Spionklon</h1>
+        <p class="muted">Pass-and-play med en spion</p>
+      </header>
+
+      <section id="setup-screen" class="card screen active">
+        <h2>Spelinställningar</h2>
+        <form id="setup-form" class="stack">
+          <label>
+            Antal spelare
+            <input id="player-count" type="number" min="3" max="12" value="5" required />
+          </label>
+
+          <label>
+            Spelarnamn (komma-separerat, valfritt)
+            <input id="player-names" type="text" placeholder="Anna, Kalle, Sara..." />
+          </label>
+
+          <label>
+            Runda (minuter)
+            <input id="round-minutes" type="number" min="1" max="15" value="5" required />
+          </label>
+
+          <label>
+            Kategori
+            <select id="category-select"></select>
+          </label>
+
+          <button type="submit">Starta runda</button>
+        </form>
+        <p id="setup-error" class="error"></p>
+      </section>
+
+      <section id="reveal-screen" class="card screen">
+        <h2 id="reveal-title">Rollutdelning</h2>
+        <p id="reveal-instruction"></p>
+        <div id="secret-box" class="secret-box hidden"></div>
+        <div class="row">
+          <button id="reveal-secret-btn">Visa roll/ord</button>
+          <button id="next-player-btn" class="hidden">Nästa spelare</button>
+        </div>
+      </section>
+
+      <section id="play-screen" class="card screen">
+        <h2>Rundan är igång</h2>
+        <p>Diskutera och ställ frågor till varandra.</p>
+        <div id="timer" class="timer">00:00</div>
+        <button id="end-round-btn">Avsluta runda</button>
+      </section>
+
+      <section id="vote-screen" class="card screen">
+        <h2>Rösta ut spionen</h2>
+        <form id="vote-form" class="stack"></form>
+        <button id="submit-vote-btn">Lås röstning</button>
+      </section>
+
+      <section id="result-screen" class="card screen">
+        <h2>Resultat</h2>
+        <p id="result-text"></p>
+        <div class="scoreboard">
+          <p><strong>Grupp:</strong> <span id="citizen-score">0</span></p>
+          <p><strong>Spion:</strong> <span id="spy-score">0</span></p>
+        </div>
+        <div class="row">
+          <button id="next-round-btn">Ny runda</button>
+          <button id="reset-match-btn" class="ghost">Reset match</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

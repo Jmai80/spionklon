@@ -1,0 +1,44 @@
+{
+  "Platser": [
+    "Flygplats",
+    "Strand",
+    "Sjukhus",
+    "Skola",
+    "Bageri",
+    "Bibliotek",
+    "Biograf",
+    "Camping",
+    "Tågstation",
+    "Nattklubb",
+    "Museum",
+    "Kontor"
+  ],
+  "Saker": [
+    "Paraply",
+    "Ryggsack",
+    "Nyckel",
+    "Kamera",
+    "Hammare",
+    "Mikrofon",
+    "Pass",
+    "Bok",
+    "Tandborste",
+    "Cykelhjälm",
+    "Ficklampa",
+    "Kikare"
+  ],
+  "Teman": [
+    "Superhjälte",
+    "Skräckfilm",
+    "Sommar",
+    "Rymden",
+    "Jul",
+    "Pirater",
+    "Dinosaurier",
+    "Robotar",
+    "Vikingar",
+    "Matlagning",
+    "Sport",
+    "Fantasy"
+  ]
+}
